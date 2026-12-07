@@ -1,0 +1,7 @@
+luma.oled
+adafruit-blinka
+adafruit-circuitpython-pn532
+gpiozero
+RPi.GPIO
+lgpio
+pigpio
